@@ -1,0 +1,86 @@
+/* Element selectors */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 24px;
+  background-color: #f4f6f8;
+  color: #1f2933;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  max-width: 360px;
+  padding: 8px 10px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Class selectors */
+.page-header {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  padding: 16px 20px;
+  background-color: #ffffff;
+  border-left: 5px solid #2563eb;
+  border-radius: 6px;
+}
+
+.subtitle {
+  margin: 6px 0 0 0;
+  color: #52606d;
+}
+
+.card {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.placeholder-text {
+  font-style: italic;
+  color: #616e7c;
+  margin: 0;
+}
+
+/* ID selectors */
+#main-title {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #102a43;
+}
+
+#add-expense-section {
+  background-color: #e8f1ff;
+  border: 1px solid #b6d4fe;
+}
+
+#expenses-section {
+  background-color: #fef9e7;
+  border: 1px solid #f9e79f;
+}
+
+#add-expense-btn {
+  padding: 9px 16px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
